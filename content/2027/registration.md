@@ -18,25 +18,29 @@ by **30 May 2027**.
 
 ## Conditions for authors
 
-- An accepted paper is included in the proceedings and submitted to IEEE Xplore
-  only if **at least one of its authors registers** and **presents it** at the
-  conference, on site or online.
-- Each paper must be presented by one of its authors. A substitute presenter
-  needs the prior approval of the Technical Programme Chairs.
+- Each paper must have **at least one author registered**.
+- One of the authors (or a qualified substitute) must **present the paper** at
+  the conference, on site or online.
+- Papers that are **not presented** at the conference will **not be included**
+  in the official proceedings and will **not appear in IEEE Xplore**.
 - A **regular** registration covers up to **two papers**. **Student** and
   **virtual** registrations cover **one paper**.
 
 ## What registration includes
 
-- Access to all sessions, including keynote talks and special sessions
-- Inclusion of the paper in the conference proceedings, and a digital copy of
-  the proceedings
-- A certificate of attendance or presentation
-- For on-site participants: coffee breaks, lunches and the conference kit
+Each registration includes:
 
-Accommodation is **not** included in the registration fee. Hotel information
-will be published on the [Venue & accommodation]({{< relref "/2027/venue" >}})
-page.
+- the conference deliverables;
+- admission to the technical sessions;
+- inclusion of your paper in the official conference proceedings and its
+  publication in IEEE Xplore.
+
+## What registration does not cover
+
+- All **bank charges** have to be paid in addition to the registration fees.
+- The registration fees do **not** cover the cost of **accommodation**, which
+  must be borne by the participant. Hotel information will be published on the
+  [Venue & accommodation]({{< relref "/2027/venue" >}}) page.
 
 ## Registration fees (EUR)
 
@@ -68,8 +72,22 @@ Your registration is confirmed only once the payment has been received and
 checked by the finance team. An official receipt is given at the registration
 desk or sent by email.
 
-**Bank transfer.** The bank details are given with the proforma invoice. Bank
-fees are paid by the participant.
+**Bank transfer.** Payments are made to the bank account below. All bank
+charges are paid by the participant, in addition to the registration fees.
+
+<div class="label-table">
+
+| Bank details | |
+|---|---|
+| Account holder | Association des Technologies du Signal et de l'Image (ATSI) |
+| Bank name | La Poste Tunisienne |
+| Account number | 1770 1000 0002 2241 0834 |
+| IBAN | TN59 1770 1000 0002 2241 0834 |
+| SWIFT code | LPTNTNTT |
+| Tax registration number (*matricule fiscal*) | 1332511/X |
+| Bank address | Bureau de Poste, Cité El Habib, 3052 Sfax, Tunisia |
+
+</div>
 
 **Order form (*bon de commande*).** Authors who wish to pay by order form are
 invited to contact the organising committee at **atsip.conf@gmail.com** before
