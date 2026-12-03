@@ -23,9 +23,10 @@ by **30 May 2027**.
   the conference, on site or online.
 - Papers that are **not presented** at the conference will **not be included**
   in the official proceedings and will **not appear in IEEE Xplore**.
-- Each registration (regular, student or virtual) covers **only one paper**.
-  One additional paper by the same author can be added for **75 €** (see the
+- Each registration covers **one paper**. With a **regular** registration,
+  one additional paper by the same author can be added for **75 €** (see the
   fees below).
+- **Student** and **virtual** registrations cover **one paper only**.
 
 ## What registration includes
 
@@ -53,8 +54,8 @@ Each registration includes:
 <tbody>
 <tr><th scope="row">Regular</th><td class="fees__eb">400 €</td><td>450 €</td></tr>
 <tr><th scope="row">Regular, IEEE member</th><td class="fees__eb">350 €</td><td>400 €</td></tr>
-<tr><th scope="row">Student<small>Valid student ID required</small></th><td class="fees__eb">300 €</td><td>350 €</td></tr>
-<tr><th scope="row">Virtual<small>Online presentation</small></th><td class="fees__eb">200 €</td><td>250 €</td></tr>
+<tr><th scope="row">Student*<small>Valid student ID required</small></th><td class="fees__eb">300 €</td><td>350 €</td></tr>
+<tr><th scope="row">Virtual*<small>Online presentation</small></th><td class="fees__eb">200 €</td><td>250 €</td></tr>
 </tbody>
 </table>
 <table class="fees__table fees__table--extras">
@@ -62,11 +63,11 @@ Each registration includes:
 <tr><th scope="col">Options</th><th scope="col">Fee</th></tr>
 </thead>
 <tbody>
-<tr><th scope="row">Additional paper, same author<small>Max. 1 per registration</small></th><td>75 €</td></tr>
+<tr><th scope="row">Additional paper, same author<small>Regular registration only, max. 1 per registration</small></th><td>75 €</td></tr>
 <tr><th scope="row">Extra page beyond the 6-page limit<small>Max. 2 per paper</small></th><td>25 € / page</td></tr>
 </tbody>
 </table>
-<p class="fees__note">Each registration covers <strong>one paper</strong>. The early-bird rate (−50 €) applies when registration <strong>and</strong> payment are completed by <strong>30 May 2027</strong>.</p>
+<p class="fees__note">* Student and virtual registrations cover <strong>one paper only</strong>.<br>The early-bird rate (−50 €) applies when registration <strong>and</strong> payment are completed by <strong>30 May 2027</strong>.</p>
 </div>
 
 ## How to register and pay
