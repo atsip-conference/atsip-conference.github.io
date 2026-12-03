@@ -1994,3 +1994,34 @@ li > input[type="checkbox"] { margin-right: 0.5em; accent-color: var(--sea); }
   font-weight: 700;
   letter-spacing: 0.05em;
 }
+
+/* Coordonnees bancaires (page Registration 2027) : meme carte que les frais. */
+.prose .bank__table { margin-top: 0.25rem; }
+.prose .bank__table tbody th { width: 34%; }
+.prose .bank__table td {
+  width: auto;
+  font-size: 1rem;
+  font-weight: 400;
+  white-space: normal;
+}
+.prose .bank__table td.bank__code {
+  font-family: var(--mono);
+  font-size: 1.02rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  color: var(--sea);
+  white-space: nowrap;
+  user-select: all;
+}
+.prose .doc-links + .bank__table { margin-top: 0; }
+.doc-links { margin: 1rem 0 0.9rem; }
+@media (max-width: 40rem) {
+  .prose .bank__table tbody tr { display: block; border-bottom: 1px solid var(--rule); }
+  .prose .bank__table tbody tr:last-child { border-bottom: 0; }
+  .prose .bank__table tbody th,
+  .prose .bank__table tbody td { display: block; width: auto; border-bottom: 0; }
+  .prose .bank__table tbody th { padding-bottom: 0; font-size: 0.85rem; color: var(--ink-soft); }
+  .prose .bank__table tbody th small { display: inline; margin-left: 0.3rem; }
+  .prose .bank__table tbody td { padding-top: 0.2rem; }
+  .prose .bank__table td.bank__code { font-size: 0.95rem; white-space: normal; }
+}

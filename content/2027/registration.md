@@ -86,24 +86,24 @@ desk or sent by email.
 **Bank transfer.** Payments are made to the bank account below. All bank
 charges are paid by the participant, in addition to the registration fees.
 
-<div class="label-table">
-
-| Bank details | |
-|---|---|
-| Account holder | Association des Technologies du Signal et de l'Image (ATSI) |
-| Bank name | La Poste Tunisienne |
-| Account number | 1770 1000 0002 2241 0834 |
-| IBAN | TN59 1770 1000 0002 2241 0834 |
-| SWIFT code | LPTNTNTT |
-| Tax registration number (*matricule fiscal*) | 1332511/X |
-| Bank address | Bureau de Poste, Cité El Habib, 3052 Sfax, Tunisia |
-
-</div>
-
 <p class="doc-links">
 <a class="doc-link" href="{{< relref "/" >}}files/ATSI_RIB.pdf" download><span class="doc-link__tag">PDF</span>Bank identity statement (RIB)</a>
 <a class="doc-link" href="{{< relref "/" >}}files/ATSI_Matricule_Fiscal.pdf" download><span class="doc-link__tag">PDF</span>Tax identification card (matricule fiscal)</a>
 </p>
+<table class="fees__table bank__table">
+<thead>
+<tr><th scope="col" colspan="2">Bank details</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Account holder</th><td>Association des Technologies du Signal et de l’Image (ATSI)</td></tr>
+<tr><th scope="row">Bank name</th><td>La Poste Tunisienne</td></tr>
+<tr><th scope="row">Account number</th><td class="bank__code">1770 1000 0002 2241 0834</td></tr>
+<tr><th scope="row">IBAN</th><td class="bank__code">TN59 1770 1000 0002 2241 0834</td></tr>
+<tr><th scope="row">SWIFT / BIC</th><td class="bank__code">LPTNTNTT</td></tr>
+<tr><th scope="row">Tax registration number<small>Matricule fiscal</small></th><td class="bank__code">1332511/X</td></tr>
+<tr><th scope="row">Bank address</th><td>Bureau de Poste, Cité El Habib, 3052 Sfax, Tunisia</td></tr>
+</tbody>
+</table>
 
 **Order form (*bon de commande*).** Authors who wish to pay by order form are
 invited to contact the organising committee at **atsip.conf@gmail.com** before
@@ -114,7 +114,7 @@ fee and start the payment process.
 
 | | |
 |---|---|
-| TBA | Registration opens |
+| 1 May 2027 | Notification of acceptance; registration opens right after |
 | 30 May 2027 | Author registration and early-bird deadline |
 | 1–4 July 2027 | Conference |
 

@@ -6,7 +6,7 @@ edition: 2027
 | | |
 |---|---|
 | 30 March 2027 | Paper submission deadline |
-| 1 May 2027 | Notification of acceptance |
+| 1 May 2027 | Notification of acceptance; [registration]({{< relref "/2027/registration" >}}) opens |
 | 15 May 2027 | [Camera-ready]({{< relref "/2027/camera-ready" >}}) and copyright form |
 | 30 May 2027 | Author [registration]({{< relref "/2027/registration" >}}) |
 | 25 June 2027 | Final programme |
