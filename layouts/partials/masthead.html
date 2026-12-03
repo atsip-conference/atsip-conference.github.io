@@ -11,8 +11,8 @@
     {{ $tabs = $tabs | append (dict "label" "Call for papers" "path" (printf "%s/call-for-papers/" $ed) "blink" false) }}
     {{ $tabs = $tabs | append (dict "label" "Important dates" "path" (printf "%s/important-dates/" $ed) "blink" false) }}
     {{ $tabs = $tabs | append (dict "label" "Committees" "path" (printf "%s/committees/" $ed) "blink" false) }}
-    {{ $tabs = $tabs | append (dict "label" "Program" "path" (printf "%s/program/" $ed) "blink" false) }}
     {{ $tabs = $tabs | append (dict "label" "Registration" "path" (printf "%s/registration/" $ed) "blink" false) }}
+    {{ $tabs = $tabs | append (dict "label" "Program" "path" (printf "%s/program/" $ed) "blink" false) }}
     {{ $tabs = $tabs | append (dict "label" "Venue" "path" (printf "%s/venue/" $ed) "blink" false) }}
   {{ end }}
   {{ $tabs = $tabs | append (dict "label" "All editions" "path" "editions/" "blink" false) }}

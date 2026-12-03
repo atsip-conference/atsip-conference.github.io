@@ -1898,3 +1898,99 @@ li > input[type="checkbox"] { margin-right: 0.5em; accent-color: var(--sea); }
 @media (max-width: 80rem) and (min-width: 40.01rem) {
   .nav a.nav__tab { padding-inline: clamp(0.55rem, 1.1vw, 0.9rem); font-size: 0.95rem; }
 }
+
+/* Tableau des frais d'inscription (page Registration 2027). */
+.fees { margin-top: 1rem; }
+.prose .fees__table {
+  display: table;
+  width: 100%;
+  margin: 0 0 1.25rem;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  border-collapse: separate;
+  border-spacing: 0;
+  overflow: hidden;
+  background: #fff;
+  font-family: var(--sans);
+  font-variant-numeric: tabular-nums;
+}
+.prose .fees__table th,
+.prose .fees__table td {
+  padding: 0.8rem 1.1rem;
+  border: 0;
+  border-bottom: 1px solid var(--rule);
+  text-align: left;
+  vertical-align: middle;
+}
+.prose .fees__table tbody tr:last-child th,
+.prose .fees__table tbody tr:last-child td { border-bottom: 0; }
+.prose .fees__table thead th {
+  background: var(--sea);
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.prose .fees__table thead th span {
+  display: block;
+  margin-top: 0.15rem;
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0;
+  text-transform: none;
+  opacity: 0.85;
+}
+.prose .fees__table tbody th { font-weight: 600; color: var(--ink); }
+.prose .fees__table tbody th small {
+  display: block;
+  margin-top: 0.1rem;
+  font-size: 0.82rem;
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+.prose .fees__table td {
+  width: 22%;
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.prose .fees__table tbody tr:nth-child(even) { background: #f8f9f6; }
+.prose .fees__table thead th.fees__eb { background: var(--amber); }
+.prose .fees__table td.fees__eb { background: #fdf3e3; color: #8a5209; }
+.prose .fees__table--extras td { width: 30%; font-size: 1rem; }
+.fees__note { margin: 0; font-size: 0.95rem; color: var(--ink-soft); }
+@media (max-width: 40rem) {
+  .prose .fees__table th,
+  .prose .fees__table td { padding: 0.6rem 0.65rem; }
+  .prose .fees__table td { font-size: 1rem; width: auto; }
+  .prose .fees__table thead th { font-size: 0.72rem; }
+}
+
+/* Boutons de telechargement des documents ATSI (RIB, carte fiscale). */
+.doc-links { display: flex; flex-wrap: wrap; gap: 0.6rem 0.8rem; margin: 1rem 0 1.5rem; }
+.prose .doc-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.6rem 1rem;
+  border: 1px solid var(--sea);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--sea);
+  font-family: var(--sans);
+  font-weight: 600;
+  text-decoration: none;
+}
+.prose .doc-link:hover,
+.prose .doc-link:focus-visible { background: var(--sea); color: #fff; }
+.doc-link__tag {
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  background: #b3261e;
+  color: #fff;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+}

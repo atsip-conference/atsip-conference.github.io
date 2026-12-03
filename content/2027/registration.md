@@ -23,8 +23,9 @@ by **30 May 2027**.
   the conference, on site or online.
 - Papers that are **not presented** at the conference will **not be included**
   in the official proceedings and will **not appear in IEEE Xplore**.
-- A **regular** registration covers up to **two papers**. **Student** and
-  **virtual** registrations cover **one paper**.
+- Each registration (regular, student or virtual) covers **only one paper**.
+  One additional paper by the same author can be added for **75 €** (see the
+  fees below).
 
 ## What registration includes
 
@@ -44,18 +45,28 @@ Each registration includes:
 
 ## Registration fees (EUR)
 
-<div class="label-table">
-
-| Category | Fee (EUR) |
-|---|---|
-| Regular | 450 € |
-| Regular, IEEE member | 400 € |
-| Student (valid student ID required) | 350 € |
-| Virtual (online presentation) | 250 € |
-| Additional paper, same author (max. 1 per registration) | 75 € |
-| Extra page beyond the 6-page limit (max. 2 per paper) | 25 € per page |
-| Early-bird discount (registration and payment by 30 May 2027) | −50 € |
-
+<div class="fees">
+<table class="fees__table">
+<thead>
+<tr><th scope="col">Registration category</th><th scope="col" class="fees__eb">Early-bird<span>until 30 May 2027</span></th><th scope="col">Standard<span>after 30 May 2027</span></th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Regular</th><td class="fees__eb">400 €</td><td>450 €</td></tr>
+<tr><th scope="row">Regular, IEEE member</th><td class="fees__eb">350 €</td><td>400 €</td></tr>
+<tr><th scope="row">Student<small>Valid student ID required</small></th><td class="fees__eb">300 €</td><td>350 €</td></tr>
+<tr><th scope="row">Virtual<small>Online presentation</small></th><td class="fees__eb">200 €</td><td>250 €</td></tr>
+</tbody>
+</table>
+<table class="fees__table fees__table--extras">
+<thead>
+<tr><th scope="col">Options</th><th scope="col">Fee</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Additional paper, same author<small>Max. 1 per registration</small></th><td>75 €</td></tr>
+<tr><th scope="row">Extra page beyond the 6-page limit<small>Max. 2 per paper</small></th><td>25 € / page</td></tr>
+</tbody>
+</table>
+<p class="fees__note">Each registration covers <strong>one paper</strong>. The early-bird rate (−50 €) applies when registration <strong>and</strong> payment are completed by <strong>30 May 2027</strong>.</p>
 </div>
 
 ## How to register and pay
@@ -89,6 +100,11 @@ charges are paid by the participant, in addition to the registration fees.
 
 </div>
 
+<p class="doc-links">
+<a class="doc-link" href="{{< relref "/" >}}files/ATSI_RIB.pdf" download><span class="doc-link__tag">PDF</span>Bank identity statement (RIB)</a>
+<a class="doc-link" href="{{< relref "/" >}}files/ATSI_Matricule_Fiscal.pdf" download><span class="doc-link__tag">PDF</span>Tax identification card (matricule fiscal)</a>
+</p>
+
 **Order form (*bon de commande*).** Authors who wish to pay by order form are
 invited to contact the organising committee at **atsip.conf@gmail.com** before
 registering. The committee will set up the procedure with them, confirm the
@@ -101,20 +117,6 @@ fee and start the payment process.
 | TBA | Registration opens |
 | 30 May 2027 | Author registration and early-bird deadline |
 | 1–4 July 2027 | Conference |
-
-## Cancellation and refunds
-
-- Cancellations must be requested **in writing** by email to
-  **atsip.conf@gmail.com**.
-- Until **TBA**: full refund, minus an administrative fee of **TBA**.
-- From **TBA** to **TBA**: **50%** refund.
-- After **TBA**, or in case of no-show: no refund.
-- **Visa refusal**: full refund minus the administrative fee, on presentation
-  of the official refusal letter.
-- A registration can be transferred to another person from the same
-  institution on written request.
-- Approved refunds are paid within 30 working days after the conference; bank
-  fees may be deducted.
 
 ## Contact
 
