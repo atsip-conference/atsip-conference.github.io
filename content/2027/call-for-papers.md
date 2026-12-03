@@ -40,7 +40,7 @@ conference:
 | Remote sensing and assimilation | Mehrez ZRIBI (FRA), Imed R. FARAH (TUN), Abdelaziz KALLEL (TUN) |
 | New technologies for communications and networking | Riadh ABDELFATTAH (TUN), Abdelmalek TOUMI (FRA) |
 | Image, video, speech and audio processing | Rachid JENNANE (FRA), Sofia BEN JEBARA (TUN), Mondher FRIKHA (TUN) |
-| Big data and cloud computing applications | Naoufel KRAIM (KSA), Mohamed FARAH (TUN), Ali DOUIK (TUN) |
+| Big data and cloud computing applications | Naoufel KRAIEM (TUN), Mohamed FARAH (TUN), Ali DOUIK (TUN) |
 | AI for advanced technologies | Bhiksha RAJ (USA), Zied LACHIRI (TUN), Najoua BEN AMARA (TUN) |
 | Advanced technologies for security | Gérard CHOLLET (FRA), Mounir SAYADI (TUN) |
 

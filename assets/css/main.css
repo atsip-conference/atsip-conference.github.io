@@ -1860,3 +1860,41 @@ main > .cover { margin-top: -1rem; }
    police normale au lieu de la police a chasse fixe des tableaux de dates. */
 .label-table td:first-child { font-family: var(--sans); font-weight: 600; white-space: normal; }
 .label-table td + td { white-space: nowrap; }
+
+/* Bandeau « Under construction » (shortcode under-construction). */
+.construction {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.9rem;
+  margin: 0 0 1.75rem;
+  padding: 0.85rem 1.1rem;
+  border: 1px dashed #d9a441;
+  border-left: 4px solid #d9a441;
+  border-radius: 6px;
+  background: #fff8e8;
+  color: #4a3410;
+}
+.construction__tag {
+  flex: none;
+  padding: 0.18rem 0.65rem;
+  border-radius: 999px;
+  background: #d9a441;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.construction__text { flex: 1 1 18rem; }
+.construction__text p { margin: 0; }
+
+/* Listes de taches markdown (- [ ]) : la case remplace la puce. */
+li:has(> input[type="checkbox"]) { list-style: none; margin-left: -1.2em; }
+li > input[type="checkbox"] { margin-right: 0.5em; accent-color: var(--sea); }
+
+/* Huit onglets sur les pages d'edition : resserres sur ecran moyen pour
+   tenir sur une ligne. */
+@media (max-width: 80rem) and (min-width: 40.01rem) {
+  .nav a.nav__tab { padding-inline: clamp(0.55rem, 1.1vw, 0.9rem); font-size: 0.95rem; }
+}

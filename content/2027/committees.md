@@ -18,17 +18,13 @@ edition: 2027
 - Gérard CHOLLET — Télécom Paris, France
 - Bhiksha RAJ — CMU, USA
 
-## Steering Committee Chair
-
-- Mohamed BEN SLIMA — ATISP, ENET'Com, Univ. of Sfax, Tunisia
-
 ## Logistics and Organisation Chair
 
 - Fathi KALLEL — ATISP, ENET'Com, Tunisia
 
 ## Steering Committee
 
-- Naoufel KRAIM — CS, KKU, Saudi Arabia
+- Naoufel KRAIEM — RIADI, Univ. Tunis, Tunisia
 - Ali KHENCHAF — ENSTA Bretagne, France
 - Ali DOUIK — ENISO, Tunisia
 - Najoua BEN AMARA — ENISO, Tunisia
@@ -71,7 +67,7 @@ edition: 2027
 - Rachid JENNANE — Univ. d'Orléans, France
 - Habib HAMAM — Univ. Moncton, Canada
 - Jean-Philippe GASTELLU-ETCHEGORRY — CESBIO, France
-- Ahmed FAKHFAKH — CNRS, Tunisia
+- Ahmed FAKHFAKH — CRNS, Tunisia
 - Mauro DALLA MURA — Grenoble INP, France
 - Mohamed ATRI — CS, KKU, Saudi Arabia
 - Abdelaziz KALLEL — CRNS, Tunisia
@@ -102,8 +98,8 @@ edition: 2027
 - Nada ALASBALI — CS, KKU, Saudi Arabia
 - Habib M. KAMMOUN — IEEE Tunisia Section
 - Maha CHARFEDDINE — IEEE SPS Tunisia Chapter
-- Mohamed BEN SLIMA — ATISP, ENET'Com, Univ. of Sfax, Tunisia
 - Hassene MNIF — Univ. of Sfax, Tunisia
+- Gopichand TALLURI — Independent AI Researcher, USA
 
 ## Publicity Committee
 
@@ -126,7 +122,7 @@ edition: 2027
 | Remote sensing and assimilation | Mehrez ZRIBI (FRA), Imed R. FARAH (TUN), Abdelaziz KALLEL (TUN) |
 | New technologies for communications and networking | Riadh ABDELFATTEH (TUN), Abdelmalek TOUMI (FRA) |
 | Image, video, speech and audio processing | Rachid JENNANE (FRA), Sofia BEN JEBARA (TUN), Mondher FRIKHA (TUN) |
-| Big data and cloud computing applications | Naoufel KRAIM (KSA), Mohamed FARAH (TUN), Ali DOUIK (TUN) |
+| Big data and cloud computing applications | Naoufel KRAIEM (TUN), Mohamed FARAH (TUN), Ali DOUIK (TUN) |
 | AI for advanced technologies | Bhiksha RAJ (USA), Zied LACHIRI (TUN), Najoua BEN AMARA (TUN) |
 | Advanced technologies for security | Gérard CHOLLET (FRA), Mounir SAYADI (TUN) |
 

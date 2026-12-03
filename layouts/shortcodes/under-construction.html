@@ -1,0 +1,7 @@
+{{/* Bandeau « Under construction » en tete de page.
+     Usage : {{< under-construction >}}Texte facultatif{{< /under-construction >}}
+     ou      {{< under-construction >}} seul (texte par defaut). */}}
+<aside class="construction" role="note">
+  <span class="construction__tag">Under construction</span>
+  <span class="construction__text">{{ with .Inner }}{{ . | markdownify }}{{ else }}This page is being prepared. Details will be published here as soon as they are confirmed.{{ end }}</span>
+</aside>
