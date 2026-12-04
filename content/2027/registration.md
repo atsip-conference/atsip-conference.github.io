@@ -10,7 +10,10 @@ description: "Registration fees, conditions and payment for ATSIP'2027, 1–4 Ju
      qui commence par le shortcode under-construction).
      Structure reprise de https://sime-conf.org/registration/ . -->
 
-{{< under-construction >}}The online registration form will be published here soon.{{< /under-construction >}}
+<p class="register-cta">
+<a class="register-cta__btn" href="https://docs.google.com/forms/d/e/1FAIpQLScuWsM1Im__eGpF5Fqwjs3MdkzLhuu0tskgufy9VwNE5zA3BA/viewform" target="_blank" rel="noopener">Register now</a>
+<span class="register-cta__note">Online registration form (Google Forms), one form per paper.</span>
+</p>
 
 ATSIP'2027 is a **hybrid conference**: authors can present **on site** in
 Sousse or **online**. At least one author of each accepted paper must register
@@ -72,8 +75,8 @@ Each registration includes:
 
 ## How to register and pay
 
-1. Fill in the **online registration form** (the link will be published here
-   when registration opens) and choose your payment method.
+1. Fill in the [**online registration form**](https://docs.google.com/forms/d/e/1FAIpQLScuWsM1Im__eGpF5Fqwjs3MdkzLhuu0tskgufy9VwNE5zA3BA/viewform), one form per paper, and
+   choose your payment method.
 2. The organising committee sends you a **proforma invoice** by email.
 3. Pay by one of the methods below, then email your proof of payment to
    **atsip.conf@gmail.com** with the subject
